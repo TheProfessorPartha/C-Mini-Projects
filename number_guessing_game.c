@@ -1,4 +1,4 @@
-number_guessing_game.c
+//number_guessing_game
 #include <stdio.h>
 #include <stdlib.h>
 #include <time.h>
